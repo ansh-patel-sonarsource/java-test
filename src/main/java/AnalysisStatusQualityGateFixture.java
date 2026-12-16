@@ -5,7 +5,7 @@ final class AnalysisStatusQualityGateFixture {
   }
 
   int divideByZero(int numerator) {
-    int denominator = 0;
+    final int denominator = 0;
     return numerator / denominator;
   }
 }
